@@ -1,0 +1,35 @@
+{
+  "base": {
+    "adoption": "A",
+    "auto_apply": false,
+    "conflict_group": "document-base",
+    "id": "basic-resume",
+    "init_command": "typst init @preview/basic-resume:0.2.9 <output-dir>",
+    "kind": "universe-template",
+    "ownership": "global",
+    "reason": "Explicit template or publication-format signal.",
+    "status": "ready",
+    "universe_ref": "@preview/basic-resume:0.2.9",
+    "version": "0.2.9"
+  },
+  "catalog_version": "2026-07-17-affiliated-formats-v3",
+  "channel": "typst-pdf",
+  "confirmation_candidates": [],
+  "enhancements": [],
+  "exclusions": [],
+  "fingerprint": "sha256:de4bc99c71407598f87c9889897184df43aff757497d5127f20a307e2803073b",
+  "next_action": "minimal-compile-preflight",
+  "optional_idea": null,
+  "preflight_result": {
+    "status": "passed",
+    "command": "typst compile resume/main.typ /tmp/basic-resume-preflight.pdf",
+    "pages": 1,
+    "warnings": "Third-party @preview/scienceicons:0.1.0 emits raw-text whitespace warnings; template output otherwise compiles."
+  },
+  "question": null,
+  "reused": false,
+  "schema_version": 1,
+  "state": "ready",
+  "style_owner": "basic-resume",
+  "typst_version": "typst 0.15.1 (9dfd3a08)"
+}

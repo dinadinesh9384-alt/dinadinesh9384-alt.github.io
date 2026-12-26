@@ -1,0 +1,13 @@
+{
+  "task_kind": "new-document",
+  "output": "pdf",
+  "signals": ["basic-resume"],
+  "hard_constraints": [
+    "ATS résumé — clean, conventional, easy to parse; concise one-page layout; use only facts supplied by the user and do not invent employers, achievements, dates, credentials, URLs, or contact information."
+  ],
+  "content_features": {
+    "code_blocks": 0,
+    "defined_terms": 0,
+    "portrait_images": 0
+  }
+}

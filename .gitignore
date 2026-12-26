@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.typst-final-diagnostics.log
+.typst-final-verification.json
+.typst-resume-review-manifest.json
+.typst-resume-review/
